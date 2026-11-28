@@ -15,3 +15,10 @@ Designed for commercial kitchens, industrial bakeries, and food manufacturing op
 * **Platform:** VEX IQ Gen 2
 * **Languages:** C/C++ (VEXcode IQ), Python
 * **Actuation:** Smart motors and precision sensors for automated egg feeding, clamping, and clean shell-separation.
+
+
+---
+
+### Demo Video of the MVP
+
+Coming soon...
